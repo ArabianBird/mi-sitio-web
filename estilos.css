@@ -1,0 +1,23 @@
+body {
+    background-color: #1a1b26;
+    color: #a9b1d6;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding-top: 100px;
+}
+
+button {
+    background-color: #7aa2f7;
+    color: #1a1b26;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #89ddff;
+}
